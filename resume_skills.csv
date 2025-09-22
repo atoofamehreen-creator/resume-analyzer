@@ -1,0 +1,12 @@
+Skill,Present
+Python,True
+Pandas,True
+NumPy,True
+Scikit-Learn,True
+Matplotlib,True
+Plotly,True
+SQL,True
+NLP,True
+Deep Learning,False
+TensorFlow,False
+Keras,False

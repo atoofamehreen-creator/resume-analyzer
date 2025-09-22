@@ -1,0 +1,7 @@
+Resume Analysis Report
+
+Skills Present:
+Python, Pandas, NumPy, Scikit-Learn, Matplotlib, Plotly, SQL, NLP
+
+Skills Missing:
+Deep Learning, TensorFlow, Keras
